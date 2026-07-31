@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these supplementary materials, please cite the article as below."
+authors:
+  - family-names: "Assi"
+    given-names: "Ilton Luiz"
+    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+title: "Beyond Digital Silos: People Analytics as a Vector of Integration – Supplementary Materials"
+version: 1.0.0
+date-released: 2026-07-31
+url: "https://github.com/[YOUR-USERNAME]/people-analytics-acv-framework"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Assi"
+      given-names: "Ilton Luiz"
+  title: "Beyond Digital Silos: People Analytics as a Vector of Integration"
+  journal: "Knowledge and Process Management"
+  year: 2026
+  publisher:
+    name: "Wiley"
+  doi: "10.XXXX/kpm.XXXXX"
